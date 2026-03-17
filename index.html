@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Prudhvi Raj — Data Analyst & AI/ML Engineer | MS CS @ Pace University | Python, SQL, ML, LLMs, Tableau | Turning raw data into intelligence" />
+  <meta property="og:title" content="Prudhvi Raj | Data Analyst & AI Engineer" />
+  <meta property="og:description"
+    content="Data Analyst, AI Engineer & ML Engineer. Building intelligent systems from data." />
+  <title>Prudhvi Raj | Data Analyst &amp; AI Engineer</title>
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%237928CA'/><stop offset='100%25' stop-color='%23FF0080'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='url(%23g)'/><text x='50' y='62' font-family='Arial' font-weight='bold' font-size='48' fill='white' text-anchor='middle'>PR</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-letters">
+        <span class="pl-p">P</span><span class="pl-r">R</span>
+      </div>
+      <div class="preloader-name">Prudhvi Raj</div>
+      <div class="preloader-bar">
+        <div class="preloader-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ===== SKIP LINK ===== -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast-notification" id="toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-check"></i> Email copied to clipboard!
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header>
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo" aria-label="Prudhvi Raj — Home">
+          Prudhvi<span class="accent-dot">.</span>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== MOBILE NAV OVERLAY ===== -->
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <ul class="mobile-nav-links" role="list">
+      <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+      <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+      <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+      <li><a href="#certifications" class="mobile-nav-link">Certifications</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-social">
+      <a href="mailto:prudhvir1509@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/prudhvirajrekula/" target="_blank" rel="noopener" aria-label="LinkedIn"><i
+          class="fa-brands fa-linkedin"></i></a>
+      <a href="https://github.com/Prudhvirajrekula" target="_blank" rel="noopener" aria-label="GitHub"><i
+          class="fa-brands fa-github"></i></a>
+    </div>
+  </div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main">
+
+    <!-- ==================== HERO ==================== -->
+    <section id="hero" class="hero-section" aria-label="Introduction">
+      <!-- Aurora background -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="aurora-orb orb-1"></div>
+        <div class="aurora-orb orb-2"></div>
+        <div class="aurora-orb orb-3"></div>
+        <div class="aurora-orb orb-4"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <!-- Particles canvas -->
+      <div id="tsparticles" aria-hidden="true"></div>
+      <!-- Floating code snippets -->
+      <div class="code-snippets" aria-hidden="true">
+        <div class="code-float code-1">
+          <pre>df.groupby('segment')<br>  .agg({'revenue':'sum'})</pre>
+        </div>
+        <div class="code-float code-2">
+          <pre>model.fit(X_train, y_train)<br>print(f"Acc: {acc:.2f}")</pre>
+        </div>
+        <div class="code-float code-3">
+          <pre>SELECT customer_id,<br>  AVG(ltv) as avg_ltv<br>FROM churn_data</pre>
+        </div>
+        <div class="code-float code-4">
+          <pre>pipeline.run(<br>  schedule='@daily')</pre>
+        </div>
+      </div>
+
+      <!-- Hero content -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Available for Full-time Roles &nbsp;·&nbsp; F1 OPT Valid through 2028
+        </div>
+        <h1 class="hero-name" id="heroName">Prudhvi Raj</h1>
+        <p class="hero-subtitle">
+          I'm a <span class="typed-accent"><span id="typed-text"></span></span>
+        </p>
+        <p class="hero-description">
+          I work across analytics, data engineering, and machine learning to build systems that turn data into
+          decisions. </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn-primary magnetic-btn">
+            View My Work <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn-secondary magnetic-btn">Get In Touch</a>
+        </div>
+        <div class="hero-tech-badges" aria-label="Core technologies">
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">SQL</span>
+          <span class="tech-badge">Tableau</span>
+          <span class="tech-badge">Scikit-learn</span>
+          <span class="tech-badge">LLMs</span>
+          <span class="tech-badge">PySpark</span>
+          <span class="tech-badge">AWS</span>
+          <span class="tech-badge">Power BI</span>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="about-section section-padding" aria-label="About me">
+      <div class="container">
+        <div class="row align-items-start g-5">
+          <!-- Bio column -->
+          <div class="col-lg-7" data-anim="fade-up">
+            <div class="section-label-sm">&#60; About Me /&#62;</div>
+            <h2 class="section-heading">
+              I Turn Data Into <span class="gradient-text">Intelligence</span>
+            </h2>
+            <p class="about-bio">
+              I'm a <strong>Data Analyst and AI/ML Engineer</strong> with a Master's in Computer Science
+              from Pace University (3.7 GPA). I love uncovering patterns in data, building machine learning
+              systems, and creating AI-powered applications. That means everything from LLM chatbots to
+              fraud detection platforms with 96% accuracy. My work lives at the intersection of
+              <em>analytics, artificial intelligence, and scalable data engineering</em>.
+              I'm looking for full-time roles in Data Analytics, AI Engineering, or ML Engineering.
+            </p>
+            <div class="about-drives">
+              <h3 class="drives-heading">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i> What Drives Me
+              </h3>
+              <p class="drives-text">
+                I'm genuinely obsessed with one question: <em>what is this data actually telling us?</em>
+                Whether that's building an AI assistant that explains customer churn in plain language,
+                training models that catch fraud in real-time, or designing dashboards that turn
+                10K+ data points into one clear story, I love making data actionable.
+                Give me rigorous analysis, clean pipelines, and ML that actually holds up in production.
+              </p>
+            </div>
+            <div class="about-info-grid">
+              <div class="info-chip"><i class="fa-solid fa-envelope" aria-hidden="true"></i> prudhvir1509@gmail.com
+              </div>
+              <div class="info-chip"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Pace University</div>
+              <div class="info-chip"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> New York, USA</div>
+              <div class="info-chip"><i class="fa-solid fa-certificate" aria-hidden="true"></i> MS, Computer Science
+              </div>
+              <div class="info-chip"><i class="fa-solid fa-id-card" aria-hidden="true"></i> F1 OPT valid through 2028
+              </div>
+              <div class="info-chip"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> DA / AI / ML Roles
+              </div>
+              <div class="info-chip"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Immediate Start</div>
+              <div class="info-chip"><i class="fa-solid fa-user" aria-hidden="true"></i> Age: 22</div>
+            </div>
+          </div>
+          <!-- Stats column -->
+          <div class="col-lg-5" data-anim="fade-up" data-anim-delay="150">
+            <div class="stats-bento">
+              <div class="stat-card glass-card">
+                <div class="stat-icon purple"><i class="fa-solid fa-database" aria-hidden="true"></i></div>
+                <div class="stat-number gradient-text">
+                  <span class="count-up" data-target="120" data-decimals="0">0</span>K+
+                </div>
+                <div class="stat-label">Records Processed Daily</div>
+              </div>
+              <div class="stat-card glass-card">
+                <div class="stat-icon blue"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+                <div class="stat-number gradient-text">
+                  <span class="count-up" data-target="40" data-decimals="0">0</span>%
+                </div>
+                <div class="stat-label">Processing Time Reduction</div>
+              </div>
+              <div class="stat-card glass-card">
+                <div class="stat-icon pink"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+                <div class="stat-number gradient-text">
+                  <span class="count-up" data-target="96" data-decimals="0">0</span>%
+                </div>
+                <div class="stat-label">Fraud Detection Accuracy</div>
+              </div>
+              <div class="stat-card glass-card">
+                <div class="stat-icon cyan"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                <div class="stat-number gradient-text">
+                  <span class="count-up" data-target="3.7" data-decimals="1">0</span>
+                </div>
+                <div class="stat-label">GPA @ Pace University</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills" class="skills-section section-padding alt-bg" aria-label="Skills and expertise">
+      <div class="container">
+        <div class="section-header text-center" data-anim="fade-up">
+          <div class="section-eyebrow">&#60; Tech Stack /&#62;</div>
+          <h2 class="section-heading">Skills &amp; <span class="gradient-text">Expertise</span></h2>
+          <p class="section-subtitle">A diverse toolkit spanning AI/ML, analytics, data engineering, and cloud
+            infrastructure</p>
+        </div>
+        <div class="skills-grid-wrap">
+
+          <div class="skill-cat-card glass-card" data-tilt data-tilt-max="8" data-tilt-speed="400"
+            data-tilt-glare="true" data-tilt-max-glare="0.05">
+            <div class="skill-cat-top">
+              <div class="skill-cat-icon" style="--ci:#a855f7"><i class="fa-solid fa-brain" aria-hidden="true"></i>
+              </div>
+              <h3 class="skill-cat-name">AI &amp; ML Engineering</h3>
+            </div>
+            <div class="skill-tag-wrap">
+              <span class="skill-tag" style="--tc:#a855f7">Scikit-learn</span>
+              <span class="skill-tag" style="--tc:#a855f7">XGBoost</span>
+              <span class="skill-tag" style="--tc:#a855f7">LSTM</span>
+              <span class="skill-tag" style="--tc:#a855f7">SHAP / LIME</span>
+              <span class="skill-tag" style="--tc:#a855f7">LLMs</span>
+              <span class="skill-tag" style="--tc:#a855f7">Prompt Engineering</span>
+              <span class="skill-tag" style="--tc:#a855f7">MLflow</span>
+            </div>
+            <div class="card-glow-bg" style="--glow:rgba(168,85,247,0.12)" aria-hidden="true"></div>
+          </div>
+
+          <div class="skill-cat-card glass-card" data-tilt data-tilt-max="8" data-tilt-speed="400"
+            data-tilt-glare="true" data-tilt-max-glare="0.05">
+            <div class="skill-cat-top">
+              <div class="skill-cat-icon" style="--ci:#3b82f6"><i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+              </div>
+              <h3 class="skill-cat-name">Data Analysis &amp; BI</h3>
+            </div>
+            <div class="skill-tag-wrap">
+              <span class="skill-tag" style="--tc:#3b82f6">Pandas</span>
+              <span class="skill-tag" style="--tc:#3b82f6">NumPy</span>
+              <span class="skill-tag" style="--tc:#3b82f6">Matplotlib</span>
+              <span class="skill-tag" style="--tc:#3b82f6">Seaborn</span>
+              <span class="skill-tag" style="--tc:#3b82f6">Tableau</span>
+              <span class="skill-tag" style="--tc:#3b82f6">Power BI</span>
+            </div>
+            <div class="card-glow-bg" style="--glow:rgba(59,130,246,0.12)" aria-hidden="true"></div>
+          </div>
+
+          <div class="skill-cat-card glass-card" data-tilt data-tilt-max="8" data-tilt-speed="400"
+            data-tilt-glare="true" data-tilt-max-glare="0.05">
+            <div class="skill-cat-top">
+              <div class="skill-cat-icon" style="--ci:#06b6d4"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+              <h3 class="skill-cat-name">Languages</h3>
+            </div>
+            <div class="skill-tag-wrap">
+              <span class="skill-tag" style="--tc:#06b6d4">Python</span>
+              <span class="skill-tag" style="--tc:#06b6d4">SQL</span>
+              <span class="skill-tag" style="--tc:#06b6d4">PySpark</span>
+              <span class="skill-tag" style="--tc:#06b6d4">Git</span>
+            </div>
+            <div class="card-glow-bg" style="--glow:rgba(6,182,212,0.12)" aria-hidden="true"></div>
+          </div>
+
+          <div class="skill-cat-card glass-card" data-tilt data-tilt-max="8" data-tilt-speed="400"
+            data-tilt-glare="true" data-tilt-max-glare="0.05">
+            <div class="skill-cat-top">
+              <div class="skill-cat-icon" style="--ci:#ec4899"><i class="fa-solid fa-gears" aria-hidden="true"></i>
+              </div>
+              <h3 class="skill-cat-name">Data Engineering</h3>
+            </div>
+            <div class="skill-tag-wrap">
+              <span class="skill-tag" style="--tc:#ec4899">Airflow</span>
+              <span class="skill-tag" style="--tc:#ec4899">ETL / ELT</span>
+              <span class="skill-tag" style="--tc:#ec4899">Data Warehousing</span>
+              <span class="skill-tag" style="--tc:#ec4899">Dimensional Modeling</span>
+              <span class="skill-tag" style="--tc:#ec4899">Data Quality</span>
+              <span class="skill-tag" style="--tc:#ec4899">Batch Processing</span>
+            </div>
+            <div class="card-glow-bg" style="--glow:rgba(236,72,153,0.12)" aria-hidden="true"></div>
+          </div>
+
+          <div class="skill-cat-card glass-card" data-tilt data-tilt-max="8" data-tilt-speed="400"
+            data-tilt-glare="true" data-tilt-max-glare="0.05">
+            <div class="skill-cat-top">
+              <div class="skill-cat-icon" style="--ci:#f97316"><i class="fa-brands fa-aws" aria-hidden="true"></i></div>
+              <h3 class="skill-cat-name">Cloud &amp; Infrastructure</h3>
+            </div>
+            <div class="skill-tag-wrap">
+              <span class="skill-tag" style="--tc:#f97316">AWS S3</span>
+              <span class="skill-tag" style="--tc:#f97316">AWS Lambda</span>
+              <span class="skill-tag" style="--tc:#f97316">BigQuery</span>
+              <span class="skill-tag" style="--tc:#f97316">Docker</span>
+              <span class="skill-tag" style="--tc:#f97316">CI/CD</span>
+              <span class="skill-tag" style="--tc:#f97316">AWS SageMaker</span>
+            </div>
+            <div class="card-glow-bg" style="--glow:rgba(249,115,22,0.12)" aria-hidden="true"></div>
+          </div>
+
+          <div class="skill-cat-card glass-card" data-tilt data-tilt-max="8" data-tilt-speed="400"
+            data-tilt-glare="true" data-tilt-max-glare="0.05">
+            <div class="skill-cat-top">
+              <div class="skill-cat-icon" style="--ci:#22c55e"><i class="fa-solid fa-server" aria-hidden="true"></i>
+              </div>
+              <h3 class="skill-cat-name">Databases</h3>
+            </div>
+            <div class="skill-tag-wrap">
+              <span class="skill-tag" style="--tc:#22c55e">PostgreSQL</span>
+              <span class="skill-tag" style="--tc:#22c55e">MySQL</span>
+              <span class="skill-tag" style="--tc:#22c55e">Redshift</span>
+              <span class="skill-tag" style="--tc:#22c55e">DynamoDB</span>
+            </div>
+            <div class="card-glow-bg" style="--glow:rgba(34,197,94,0.12)" aria-hidden="true"></div>
+          </div>
+
+          <div class="skill-cat-card glass-card" data-tilt data-tilt-max="8" data-tilt-speed="400"
+            data-tilt-glare="true" data-tilt-max-glare="0.05">
+            <div class="skill-cat-top">
+              <div class="skill-cat-icon" style="--ci:#818cf8"><i class="fa-solid fa-plug" aria-hidden="true"></i></div>
+              <h3 class="skill-cat-name">APIs &amp; Interfaces</h3>
+            </div>
+            <div class="skill-tag-wrap">
+              <span class="skill-tag" style="--tc:#818cf8">REST APIs</span>
+              <span class="skill-tag" style="--tc:#818cf8">FastAPI</span>
+              <span class="skill-tag" style="--tc:#818cf8">Streamlit</span>
+            </div>
+            <div class="card-glow-bg" style="--glow:rgba(129,140,248,0.12)" aria-hidden="true"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE ==================== -->
+    <section id="experience" class="experience-section section-padding" aria-label="Work experience">
+      <div class="container">
+        <div class="section-header text-center" data-anim="fade-up">
+          <div class="section-eyebrow">&#60; Work History /&#62;</div>
+          <h2 class="section-heading">Professional <span class="gradient-text">Experience</span></h2>
+        </div>
+        <div class="timeline" role="list">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-line-fill" id="timelineFill"></div>
+          </div>
+
+          <!-- Tech Mynds -->
+          <div class="timeline-item tl-right" role="listitem" data-anim="fade-left">
+            <div class="timeline-dot" aria-hidden="true">
+              <div class="dot-ring"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="exp-header">
+                <div class="exp-icon-wrap"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i></div>
+                <div class="exp-meta">
+                  <h3 class="exp-title gradient-text">Data Analyst</h3>
+                  <div class="exp-company">Tech Mynds Inc</div>
+                  <div class="exp-info-row">
+                    <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> Sep 2025 – Present</span>
+                    <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> United States · Hybrid</span>
+                  </div>
+                </div>
+                <span class="exp-status-badge">Current</span>
+              </div>
+              <ul class="exp-list">
+                <li>Cut monthly report generation from <strong>6 hours down to 45 minutes</strong> by building automated
+                  SQL infrastructure that consolidates 3 databases into a single source of truth</li>
+                <li>Built an automated data quality framework with <strong>4 validation checks</strong> that catches
+                  upstream issues before they reach any of the 12 production dashboards</li>
+                <li>Refactored <strong>15+ queries</strong> into reusable modules, which improved team efficiency by 30%
+                  and made onboarding new analysts much smoother</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Urpan Technologies -->
+          <div class="timeline-item tl-left" role="listitem" data-anim="fade-right">
+            <div class="timeline-dot" aria-hidden="true">
+              <div class="dot-ring"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="exp-header">
+                <div class="exp-icon-wrap"><i class="fa-solid fa-robot" aria-hidden="true"></i></div>
+                <div class="exp-meta">
+                  <h3 class="exp-title gradient-text">Data Engineer</h3>
+                  <div class="exp-company">Urpan Technologies Inc</div>
+                  <div class="exp-info-row">
+                    <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> Sep 2024 – Jul 2025</span>
+                    <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Remote, USA</span>
+                  </div>
+                </div>
+              </div>
+              <ul class="exp-list">
+                <li>Brought GenAI assistant response time down from <strong>1.2 seconds to 800ms</strong> by adding
+                  PostgreSQL caching, which also cut API calls by 40%</li>
+                <li>Sped up ML model training by <strong>20%</strong> by switching to vectorized Pandas operations on
+                  50K+ customer records instead of row-by-row loops</li>
+                <li>Wrote Python transformation scripts that pull data from <strong>4 different sources</strong> and
+                  standardize everything into one consistent schema for downstream models</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Vimtra -->
+          <div class="timeline-item tl-right" role="listitem" data-anim="fade-left">
+            <div class="timeline-dot" aria-hidden="true">
+              <div class="dot-ring"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="exp-header">
+                <div class="exp-icon-wrap"><i class="fa-solid fa-building" aria-hidden="true"></i></div>
+                <div class="exp-meta">
+                  <h3 class="exp-title gradient-text">Data &amp; Analytics Engineer</h3>
+                  <div class="exp-company">Vimtra Ventures Pvt. Ltd</div>
+                  <div class="exp-info-row">
+                    <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> Dec 2021 – Jul 2023</span>
+                    <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Chennai, India · On-site</span>
+                  </div>
+                </div>
+              </div>
+              <ul class="exp-list">
+                <li>Built an automated ETL pipeline using PySpark that processes <strong>120K+ property records</strong>
+                  every day, eliminating about 10 to 12 hours of manual data work each week</li>
+                <li>Designed a star-schema data warehouse that became the backbone for <strong>$2M+ in investment
+                    analysis</strong> and reporting</li>
+                <li>Reduced data quality issues by <strong>85%</strong> by building a validation framework that catches
+                  bad records automatically before they make it into any reports</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section id="education" class="education-section section-padding alt-bg" aria-label="Education">
+      <div class="container">
+        <div class="section-header text-center" data-anim="fade-up">
+          <div class="section-eyebrow">&#60; Academic Background /&#62;</div>
+          <h2 class="section-heading">My <span class="gradient-text">Education</span></h2>
+        </div>
+        <div class="edu-grid">
+          <div class="edu-card glass-card" data-anim="fade-up">
+            <div class="edu-icon-wrap"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></div>
+            <div class="edu-body">
+              <div class="edu-degree">Master of Science</div>
+              <div class="edu-field">Computer Science</div>
+              <div class="edu-university">Pace University — New York, USA</div>
+              <div class="edu-row">
+                <span class="edu-date">Sep 2023 – May 2025</span>
+                <span class="edu-gpa-badge">GPA: 3.7 / 4.0</span>
+              </div>
+              <p class="edu-achievement">
+                <i class="fa-solid fa-trophy" aria-hidden="true"></i>
+                Champion, Pace University Intercollegiate Chess Tournament — strategic thinking demonstrated outplaying
+                10 participants across elimination rounds.
+              </p>
+            </div>
+          </div>
+          <div class="edu-card glass-card" data-anim="fade-up" data-anim-delay="150">
+            <div class="edu-icon-wrap"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+            <div class="edu-body">
+              <div class="edu-degree">Bachelor of Technology</div>
+              <div class="edu-field">Computer Science Engineering</div>
+              <div class="edu-university">KL University Hyderabad — India</div>
+              <div class="edu-row">
+                <span class="edu-date">Jun 2019 – May 2023</span>
+                <span class="edu-gpa-badge">CGPA: 8.55 / 10.0</span>
+              </div>
+              <p class="edu-achievement">
+                <i class="fa-solid fa-shield" aria-hidden="true"></i>
+                Best Vice-President, Cybersecurity Club — organized 12+ workshops, grew membership 35%, forged industry
+                partnerships.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects" class="projects-section section-padding" aria-label="Projects">
+      <div class="container">
+        <div class="section-header text-center" data-anim="fade-up">
+          <div class="section-eyebrow">&#60; Featured Work /&#62;</div>
+          <h2 class="section-heading">AI, ML &amp; <span class="gradient-text">Analytics</span> Projects</h2>
+          <p class="section-subtitle">Building intelligent systems from data, end to end</p>
+        </div>
+        <div class="projects-grid">
+
+          <!-- Muffin GenAI (Featured) -->
+          <div class="proj-card glass-card featured-proj" data-tilt data-tilt-max="6" data-tilt-glare="true"
+            data-tilt-max-glare="0.12">
+            <div class="proj-top" style="--pc:#a855f7">
+              <div class="proj-icon"><i class="fa-solid fa-robot" aria-hidden="true"></i></div>
+              <span class="proj-cat-badge" style="--pb:#a855f7">AI / LLM</span>
+            </div>
+            <div class="proj-body">
+              <h3 class="proj-name">Muffin — GenAI Assistant</h3>
+              <p class="proj-desc">AI chatbot powered by Gemini 2.0 Flash that explains customer churn risk in plain
+                language using advanced NLP and semantic similarity. Bridges the gap between raw ML predictions and
+                human-readable insights.</p>
+              <div class="proj-tags">
+                <span>Gemini 2.0</span><span>SentenceTransformers</span><span>Streamlit</span><span>NLP</span>
+              </div>
+            </div>
+            <div class="proj-footer">
+              <a href="https://churn-gemini.streamlit.app/" target="_blank" rel="noopener" class="proj-link"
+                aria-label="Live demo">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+              </a>
+            </div>
+            <div class="shimmer" aria-hidden="true"></div>
+          </div>
+
+          <!-- Fraud Detection (Featured) -->
+          <div class="proj-card glass-card featured-proj" data-tilt data-tilt-max="6" data-tilt-glare="true"
+            data-tilt-max-glare="0.12">
+            <div class="proj-top" style="--pc:#ef4444">
+              <div class="proj-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+              <span class="proj-cat-badge" style="--pb:#ef4444">ML / AWS</span>
+            </div>
+            <div class="proj-body">
+              <h3 class="proj-name">Fraud Detection Platform</h3>
+              <p class="proj-desc">Real-time fraud detection on AWS with <strong>96% accuracy</strong> and &lt;120ms
+                response time. XGBoost + PySpark pipeline with MLflow experiment tracking and DynamoDB for real-time
+                storage.</p>
+              <div class="proj-tags">
+                <span>XGBoost</span><span>PySpark</span><span>AWS SageMaker</span><span>MLflow</span>
+              </div>
+            </div>
+            <div class="proj-footer">
+              <a href="https://github.com/Prudhvirajrekula/Advanced-Credit-Card-Fraud-Detection-Pipeline"
+                target="_blank" rel="noopener" class="proj-link" aria-label="GitHub repository">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+              </a>
+            </div>
+            <div class="shimmer" aria-hidden="true"></div>
+          </div>
+
+          <!-- Churn & LTV -->
+          <div class="proj-card glass-card" data-tilt data-tilt-max="8" data-tilt-glare="true"
+            data-tilt-max-glare="0.1">
+            <div class="proj-top" style="--pc:#0ea5e9">
+              <div class="proj-icon"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i></div>
+              <span class="proj-cat-badge" style="--pb:#0ea5e9">Analytics + ML</span>
+            </div>
+            <div class="proj-body">
+              <h3 class="proj-name">Churn &amp; LTV Intelligence</h3>
+              <p class="proj-desc">Full-stack analytics platform predicting customer churn and lifetime value with
+                automated ETL pipelines and an interactive dashboard.</p>
+              <div class="proj-tags">
+                <span>Python</span><span>MySQL</span><span>Streamlit</span><span>ETL</span>
+              </div>
+            </div>
+            <div class="proj-footer">
+              <a href="https://github.com/Prudhvirajrekula/customer-churn-prediction-2.0" target="_blank" rel="noopener"
+                class="proj-link" aria-label="GitHub repository">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+              </a>
+            </div>
+            <div class="shimmer" aria-hidden="true"></div>
+          </div>
+
+          <!-- Real Estate -->
+          <div class="proj-card glass-card" data-tilt data-tilt-max="8" data-tilt-glare="true"
+            data-tilt-max-glare="0.1">
+            <div class="proj-top" style="--pc:#22c55e">
+              <div class="proj-icon"><i class="fa-solid fa-house" aria-hidden="true"></i></div>
+              <span class="proj-cat-badge" style="--pb:#22c55e">ML App</span>
+            </div>
+            <div class="proj-body">
+              <h3 class="proj-name">Real Estate Forecasting</h3>
+              <p class="proj-desc">ML web app for Connecticut real estate price prediction with XGBoost and Random
+                Forest, deployed as an interactive Streamlit application.</p>
+              <div class="proj-tags">
+                <span>XGBoost</span><span>Random Forest</span><span>Streamlit</span><span>Python</span>
+              </div>
+            </div>
+            <div class="proj-footer">
+              <a href="https://github.com/Prudhvirajrekula/Real-Estate-Price-Forecasting-Connecticut" target="_blank"
+                rel="noopener" class="proj-link" aria-label="GitHub repository">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+              </a>
+            </div>
+            <div class="shimmer" aria-hidden="true"></div>
+          </div>
+
+          <!-- EV Prediction -->
+          <div class="proj-card glass-card" data-tilt data-tilt-max="8" data-tilt-glare="true"
+            data-tilt-max-glare="0.1">
+            <div class="proj-top" style="--pc:#f59e0b">
+              <div class="proj-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+              <span class="proj-cat-badge" style="--pb:#f59e0b">Analytics + ML</span>
+            </div>
+            <div class="proj-body">
+              <h3 class="proj-name">EV Prediction App</h3>
+              <p class="proj-desc">Interactive EV analytics dashboard with KeplerGL geospatial mapping and 94%
+                prediction accuracy using Random Forest for Washington State EV data.</p>
+              <div class="proj-tags">
+                <span>KeplerGL</span><span>Random Forest</span><span>Streamlit</span><span>Pandas</span>
+              </div>
+            </div>
+            <div class="proj-footer">
+              <a href="https://github.com/Prudhvirajrekula/EV-Insights-WA-Streamlit-App" target="_blank" rel="noopener"
+                class="proj-link" aria-label="GitHub repository">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+              </a>
+            </div>
+            <div class="shimmer" aria-hidden="true"></div>
+          </div>
+
+          <!-- Job Market Dashboard -->
+          <div class="proj-card glass-card" data-tilt data-tilt-max="8" data-tilt-glare="true"
+            data-tilt-max-glare="0.1">
+            <div class="proj-top" style="--pc:#ec4899">
+              <div class="proj-icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></div>
+              <span class="proj-cat-badge" style="--pb:#ec4899">BI / Analytics</span>
+            </div>
+            <div class="proj-body">
+              <h3 class="proj-name">Job Market Dashboard</h3>
+              <p class="proj-desc">Tableau dashboard analyzing 10K+ job postings with salary insights across data roles,
+                uncovering hiring trends in the US tech market.</p>
+              <div class="proj-tags">
+                <span>Tableau</span><span>Data Analysis</span><span>Visualization</span><span>Statistics</span>
+              </div>
+            </div>
+            <div class="proj-footer">
+              <a href="https://public.tableau.com/app/profile/prudhvi.raj5686/viz/USA_Job_Market_Analysis/JobAnalysis"
+                target="_blank" rel="noopener" class="proj-link" aria-label="Tableau dashboard">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Tableau
+              </a>
+            </div>
+            <div class="shimmer" aria-hidden="true"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS ==================== -->
+    <section id="certifications" class="certs-section section-padding alt-bg" aria-label="Certifications">
+      <div class="container">
+        <div class="section-header text-center" data-anim="fade-up">
+          <div class="section-eyebrow">&#60; Credentials /&#62;</div>
+          <h2 class="section-heading">Certifications &amp; <span class="gradient-text">Awards</span></h2>
+        </div>
+        <div class="swiper certs-swiper" data-anim="fade-up" data-anim-delay="100">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <a class="cert-card glass-card" href="https://www.credly.com/organizations/amazon-web-services"
+                target="_blank" rel="noopener">
+                <div class="cert-issuer-icon" style="--ii:#f97316"><i class="fa-brands fa-aws" aria-hidden="true"></i>
+                </div>
+                <div class="cert-name">AWS Educate Introduction to Generative AI</div>
+                <div class="cert-by">Amazon Web Services</div>
+                <div class="cert-year-tag">2024</div>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="cert-card glass-card" href="https://courses.nvidia.com/certificates" target="_blank"
+                rel="noopener">
+                <div class="cert-issuer-icon" style="--ii:#22c55e"><i class="fa-solid fa-microchip"
+                    aria-hidden="true"></i></div>
+                <div class="cert-name">Building LLM Applications with Prompt Engineering</div>
+                <div class="cert-by">NVIDIA</div>
+                <div class="cert-year-tag">2024</div>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="cert-card glass-card" href="https://www.credly.com/organizations/amazon-web-services"
+                target="_blank" rel="noopener">
+                <div class="cert-issuer-icon" style="--ii:#f97316"><i class="fa-brands fa-aws" aria-hidden="true"></i>
+                </div>
+                <div class="cert-name">AWS Educate Machine Learning Foundations</div>
+                <div class="cert-by">Amazon Web Services</div>
+                <div class="cert-year-tag">2024</div>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="cert-card glass-card" href="https://verify.coursera.org" target="_blank" rel="noopener">
+                <div class="cert-issuer-icon" style="--ii:#3b82f6"><i class="fa-solid fa-brain" aria-hidden="true"></i>
+                </div>
+                <div class="cert-name">Machine Learning Specialization</div>
+                <div class="cert-by">Columbia University</div>
+                <div class="cert-year-tag">2024</div>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="cert-card glass-card" href="https://futureskills.nasscom.in" target="_blank" rel="noopener">
+                <div class="cert-issuer-icon" style="--ii:#a855f7"><i class="fa-solid fa-chart-bar"
+                    aria-hidden="true"></i></div>
+                <div class="cert-name">Fundamentals of Data Analytics</div>
+                <div class="cert-by">NASSCOM</div>
+                <div class="cert-year-tag">2023</div>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="cert-card glass-card"
+                href="https://learn.microsoft.com/en-us/certifications/azure-fundamentals/" target="_blank"
+                rel="noopener">
+                <div class="cert-issuer-icon" style="--ii:#0ea5e9"><i class="fa-brands fa-microsoft"
+                    aria-hidden="true"></i></div>
+                <div class="cert-name">Microsoft Certified: Azure Fundamentals</div>
+                <div class="cert-by">Microsoft</div>
+                <div class="cert-year-tag">2023</div>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="cert-card glass-card" href="https://graphacademy.neo4j.com" target="_blank" rel="noopener">
+                <div class="cert-issuer-icon" style="--ii:#22c55e"><i class="fa-solid fa-diagram-project"
+                    aria-hidden="true"></i></div>
+                <div class="cert-name">Graph Data Science Certification</div>
+                <div class="cert-by">Neo4j</div>
+                <div class="cert-year-tag">2024</div>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="cert-card glass-card" href="https://www.credly.com/organizations/amazon-web-services"
+                target="_blank" rel="noopener">
+                <div class="cert-issuer-icon" style="--ii:#f97316"><i class="fa-brands fa-aws" aria-hidden="true"></i>
+                </div>
+                <div class="cert-name">AWS Academy Cloud Architecting</div>
+                <div class="cert-by">Amazon Web Services</div>
+                <div class="cert-year-tag">2024</div>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="cert-card glass-card"
+                href="https://catalog-education.oracle.com/pls/certview/ecertificateVerify" target="_blank"
+                rel="noopener">
+                <div class="cert-issuer-icon" style="--ii:#ef4444"><i class="fa-solid fa-cloud" aria-hidden="true"></i>
+                </div>
+                <div class="cert-name">OCI 2025 Certified Data Science Professional</div>
+                <div class="cert-by">Oracle</div>
+                <div class="cert-year-tag">2025</div>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="cert-card glass-card"
+                href="https://catalog-education.oracle.com/pls/certview/ecertificateVerify" target="_blank"
+                rel="noopener">
+                <div class="cert-issuer-icon" style="--ii:#ef4444"><i class="fa-solid fa-robot" aria-hidden="true"></i>
+                </div>
+                <div class="cert-name">OCI 2025 Certified Generative AI Professional</div>
+                <div class="cert-by">Oracle</div>
+                <div class="cert-year-tag">2025</div>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-prev cert-prev" aria-label="Previous"></div>
+          <div class="swiper-button-next cert-next" aria-label="Next"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="contact-section section-padding" aria-label="Contact">
+      <div class="container">
+        <div class="section-header text-center" data-anim="fade-up">
+          <div class="section-eyebrow">&#60; Let's Talk /&#62;</div>
+          <h2 class="contact-heading">
+            Let's Build Something <span class="gradient-text">Amazing</span>
+          </h2>
+          <p class="contact-sub">
+            Open to full-time Data Analyst, AI Engineer, ML Engineer, and Data Engineer roles
+          </p>
+        </div>
+        <div class="contact-cards-row" data-anim="fade-up" data-anim-delay="150">
+          <button class="contact-card glass-card copy-email-btn" data-email="prudhvir1509@gmail.com"
+            aria-label="Copy email to clipboard">
+            <div class="cc-icon" style="--cc:#a855f7"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+            <div class="cc-content">
+              <div class="cc-label">Email</div>
+              <div class="cc-value">prudhvir1509@gmail.com</div>
+            </div>
+            <div class="cc-action"><i class="fa-regular fa-copy" aria-hidden="true"></i></div>
+          </button>
+          <a href="https://www.linkedin.com/in/prudhvirajrekula/" target="_blank" rel="noopener"
+            class="contact-card glass-card" aria-label="LinkedIn profile">
+            <div class="cc-icon" style="--cc:#0ea5e9"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></div>
+            <div class="cc-content">
+              <div class="cc-label">LinkedIn</div>
+              <div class="cc-value">prudhvirajrekula</div>
+            </div>
+            <div class="cc-action"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
+          </a>
+          <a href="https://github.com/Prudhvirajrekula" target="_blank" rel="noopener" class="contact-card glass-card"
+            aria-label="GitHub profile">
+            <div class="cc-icon" style="--cc:#f1f5f9"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
+            <div class="cc-content">
+              <div class="cc-label">GitHub</div>
+              <div class="cc-value">Prudhvirajrekula</div>
+            </div>
+            <div class="cc-action"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" aria-label="Footer">
+    <div class="footer-gradient-line" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <p class="footer-copy">
+        Designed &amp; Built by <span class="gradient-text">Prudhvi Raj</span> &copy; 2025
+      </p>
+      <div class="footer-social-row">
+        <a href="mailto:prudhvir1509@gmail.com" aria-label="Send email"><i class="fa-solid fa-envelope"
+            aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/prudhvirajrekula/" target="_blank" rel="noopener" aria-label="LinkedIn"><i
+            class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+        <a href="https://github.com/Prudhvirajrekula" target="_blank" rel="noopener" aria-label="GitHub"><i
+            class="fa-brands fa-github" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
