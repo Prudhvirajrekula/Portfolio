@@ -420,12 +420,10 @@
                 <span class="exp-status-badge">Current</span>
               </div>
               <ul class="exp-list">
-                <li>Cut monthly report generation from <strong>6 hours down to 45 minutes</strong> by building automated
-                  SQL infrastructure that consolidates 3 databases into a single source of truth</li>
-                <li>Built an automated data quality framework with <strong>4 validation checks</strong> that catches
-                  upstream issues before they reach any of the 12 production dashboards</li>
-                <li>Refactored <strong>15+ queries</strong> into reusable modules, which improved team efficiency by 30%
-                  and made onboarding new analysts much smoother</li>
+                <li>Migrated 8 Excel-based monthly reports into parameterized SQL views across MySQL and a central data warehouse, cutting reporting time from <strong>6 hours down to 45 minutes</strong> (87% reduction) and eliminating all engineering tickets for routine data pulls</li>
+                <li>Enforced <strong>4 Python data quality checks</strong> at the staging layer covering row counts, null thresholds, schema validation, and referential integrity, protecting 12 Tableau dashboards in weekly leadership meetings and cutting data incidents by 60% in Q1</li>
+                <li>Refactored <strong>15+ one-off SQL scripts</strong> into a shared version-controlled Git library, removing 30% of duplicate logic and cutting new-hire ramp-up from two sprints to one</li>
+                <li>Ran A/B tests on dashboard variants using Python statistical analysis; the winning layout cut <strong>time-to-insight by 22%</strong> and was rolled out across all 12 dashboards</li>
               </ul>
             </div>
           </div>
@@ -448,12 +446,10 @@
                 </div>
               </div>
               <ul class="exp-list">
-                <li>Brought GenAI assistant response time down from <strong>1.2 seconds to 800ms</strong> by adding
-                  PostgreSQL caching, which also cut API calls by 40%</li>
-                <li>Sped up ML model training by <strong>20%</strong> by switching to vectorized Pandas operations on
-                  50K+ customer records instead of row-by-row loops</li>
-                <li>Wrote Python transformation scripts that pull data from <strong>4 different sources</strong> and
-                  standardize everything into one consistent schema for downstream models</li>
+                <li>Consolidated churn and revenue data from <strong>4 separate sources</strong> (relational DB, CSV, REST API, webhooks) into a unified Python ELT pipeline, trimming per-sprint analytics prep by 15% and freeing the team from weekly manual data-stitching</li>
+                <li>Rewrote time-series processing on <strong>50K+ customer records</strong> using vectorized Pandas with chunked I/O, cutting pipeline run time by 20% and enabling daily trend refreshes instead of weekly batch runs</li>
+                <li>Added a query-result caching layer; response time dropped from <strong>1.2 seconds to 800ms</strong>, redundant API calls fell 40%, and the 3 most-used reports loaded below 1 second for the first time</li>
+                <li>Modeled star-schema tables across <strong>3 domains</strong> (churn, revenue, product usage), giving analysts direct access to clean fact tables and cutting ad-hoc engineering requests by 35% within one quarter</li>
               </ul>
             </div>
           </div>
@@ -467,7 +463,7 @@
               <div class="exp-header">
                 <div class="exp-icon-wrap"><i class="fa-solid fa-building" aria-hidden="true"></i></div>
                 <div class="exp-meta">
-                  <h3 class="exp-title gradient-text">Data &amp; Analytics Engineer</h3>
+                  <h3 class="exp-title gradient-text">Data Analyst</h3>
                   <div class="exp-company">Vimtra Ventures Pvt. Ltd</div>
                   <div class="exp-info-row">
                     <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> Dec 2021 – Jul 2023</span>
@@ -476,12 +472,10 @@
                 </div>
               </div>
               <ul class="exp-list">
-                <li>Built an automated ETL pipeline using PySpark that processes <strong>120K+ property records</strong>
-                  every day, eliminating about 10 to 12 hours of manual data work each week</li>
-                <li>Designed a star-schema data warehouse that became the backbone for <strong>$2M+ in investment
-                    analysis</strong> and reporting</li>
-                <li>Reduced data quality issues by <strong>85%</strong> by building a validation framework that catches
-                  bad records automatically before they make it into any reports</li>
+                <li>Built a PySpark ETL pipeline loading <strong>120K+ real estate transaction records</strong> daily via incremental refreshes, replacing a manual spreadsheet process that consumed 10 to 12 hours per week</li>
+                <li>Designed a Python NLP pipeline (spaCy, regex, NER) parsing <strong>50+ investment memos per week</strong> into structured database tables, shrinking deal screening from 5 days to 3 days</li>
+                <li>Delivered Power BI dashboards tracking <strong>8 investment KPIs</strong> (occupancy rate, rent yield, cap rate, ROI) used by 5+ executives in bi-weekly investment committee meetings, saving 4 hours of prep per session</li>
+                <li>Built an ML deal-scoring model ranking opportunities across <strong>7 financial criteria</strong> (IRR, cap rate, DCR), cutting manual review from 7 days to 2 days</li>
               </ul>
             </div>
           </div>
